@@ -1,0 +1,145 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #172033;
+  background: #eef2f7;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: inherit; }
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 18px 32px;
+  background: #ffffff;
+  border-bottom: 1px solid #dce2ea;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.subtitle {
+  display: block;
+  color: #718096;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+nav {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+nav a, button, .button-link {
+  border: 0;
+  background: #2454ff;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 12px;
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+nav a {
+  background: #edf2ff;
+  color: #2454ff;
+}
+
+nav a.active { background: #2454ff; color: white; }
+
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 28px;
+}
+
+.card, .auth-card, .hero, .column {
+  background: white;
+  border: 1px solid #dce2ea;
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 18px 45px rgba(31, 41, 55, 0.06);
+}
+
+.auth-card {
+  max-width: 460px;
+  margin: 60px auto;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input, textarea, select {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 12px;
+  font: inherit;
+  background: white;
+  color: #172033;
+}
+
+textarea { min-height: 86px; resize: vertical; }
+
+.error {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 12px 14px;
+  border-radius: 12px;
+}
+
+.center { text-align: center; }
+
+.hero {
+  margin-bottom: 20px;
+  background: linear-gradient(135deg, #ffffff, #edf2ff);
+}
+
+.forms-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.column {
+  min-height: 360px;
+}
+
+.column h2 { margin-top: 0; }
+
+.task {
+  background: #f8fafc;
+  border: 1px solid #dbe3ee;
+  border-radius: 18px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.task h3 { margin: 0 0 8px; }
+.task p { color: #64748b; }
+
+.danger {
+  background: #ef4444;
+  margin-top: 8px;
+  width: 100%;
+}
+
+@media (max-width: 850px) {
+  .header, nav { flex-direction: column; align-items: stretch; }
+  .forms-grid, .board { grid-template-columns: 1fr; }
+}
